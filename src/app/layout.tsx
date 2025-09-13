@@ -15,13 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alex Johnson - Full Stack Developer",
-  description: "Portfolio of Alex Johnson, a passionate full-stack developer creating beautiful digital experiences.",
+  title: "Portfolio - Full Stack Developer",
+  description: "Portfolio of a passionate full-stack developer creating beautiful digital experiences.",
   keywords: ["portfolio", "developer", "full-stack", "react", "nextjs", "typescript"],
-  authors: [{ name: "Alex Johnson" }],
+  authors: [{ name: "Developer" }],
   openGraph: {
-    title: "Alex Johnson - Full Stack Developer",
-    description: "Portfolio of Alex Johnson, a passionate full-stack developer creating beautiful digital experiences.",
+    title: "Portfolio - Full Stack Developer",
+    description: "Portfolio of a passionate full-stack developer creating beautiful digital experiences.",
     type: "website",
   },
 };

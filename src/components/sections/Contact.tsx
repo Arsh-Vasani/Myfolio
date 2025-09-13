@@ -277,7 +277,12 @@ const Contact = () => {
                 <Button
                   variant="outline"
                   size="lg"
-                  onClick={() => window.open(personalData.social.linkedin, "_blank")}
+                  onClick={() => {
+                    if (personalData.social.linkedin) {
+                      window.open(personalData.social.linkedin, "_blank");
+                    }
+                  }}
+                  disabled={!personalData.social.linkedin}
                 >
                   <Linkedin className="mr-2 h-5 w-5" />
                   Connect on LinkedIn

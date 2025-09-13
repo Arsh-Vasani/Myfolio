@@ -9,10 +9,10 @@ export const personalData = {
   avatar: "/api/placeholder/300/300",
   resume: "/resume.pdf",
   social: {
-    github: "https://github.com/alexjohnson",
-    linkedin: "https://linkedin.com/in/alexjohnson",
-    twitter: "https://twitter.com/alexjohnson",
-    dribbble: "https://dribbble.com/alexjohnson",
-    behance: "https://behance.net/alexjohnson"
+    github: "",
+    linkedin: "",
+    twitter: "",
+    dribbble: "",
+    behance: ""
   }
 };

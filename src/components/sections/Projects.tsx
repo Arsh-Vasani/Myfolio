@@ -126,7 +126,12 @@ const Projects = () => {
                         size="sm"
                         variant="outline"
                         className="flex-1"
-                        onClick={() => window.open(project.liveUrl, "_blank")}
+                        onClick={() => {
+                          if (project.liveUrl) {
+                            window.open(project.liveUrl, "_blank");
+                          }
+                        }}
+                        disabled={!project.liveUrl}
                       >
                         <Eye className="mr-2 h-4 w-4" />
                         Live Demo
@@ -135,7 +140,12 @@ const Projects = () => {
                         size="sm"
                         variant="outline"
                         className="flex-1"
-                        onClick={() => window.open(project.githubUrl, "_blank")}
+                        onClick={() => {
+                          if (project.githubUrl) {
+                            window.open(project.githubUrl, "_blank");
+                          }
+                        }}
+                        disabled={!project.githubUrl}
                       >
                         <Github className="mr-2 h-4 w-4" />
                         Code

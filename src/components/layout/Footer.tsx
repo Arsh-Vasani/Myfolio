@@ -28,7 +28,7 @@ const Footer = () => {
             transition={{ duration: 0.6 }}
             className="space-y-4"
           >
-            <h3 className="text-2xl font-bold text-primary">Alex Johnson</h3>
+            <h3 className="text-2xl font-bold text-primary">Developer</h3>
             <p className="text-muted-foreground">
               Full Stack Developer creating digital experiences that matter.
             </p>
@@ -36,9 +36,14 @@ const Footer = () => {
               {socialLinks.map(({ icon: Icon, href, label }) => (
                 <motion.a
                   key={label}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={href || "#"}
+                  onClick={(e) => {
+                    if (!href) {
+                      e.preventDefault();
+                    }
+                  }}
+                  target={href ? "_blank" : "_self"}
+                  rel={href ? "noopener noreferrer" : ""}
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   className="p-2 rounded-lg bg-accent hover:bg-primary hover:text-primary-foreground transition-colors duration-200"
@@ -98,7 +103,7 @@ const Footer = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-8 pt-8 border-t border-border text-center text-muted-foreground"
         >
-          <p>&copy; 2024 Alex Johnson. All rights reserved.</p>
+          <p>&copy; 2024 Developer. All rights reserved.</p>
         </motion.div>
       </div>
     </footer>

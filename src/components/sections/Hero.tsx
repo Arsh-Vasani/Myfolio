@@ -95,9 +95,14 @@ const Hero = () => {
               {socialLinks.map(({ icon: Icon, href, label }, index) => (
                 <motion.a
                   key={label}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={href || "#"}
+                  onClick={(e) => {
+                    if (!href) {
+                      e.preventDefault();
+                    }
+                  }}
+                  target={href ? "_blank" : "_self"}
+                  rel={href ? "noopener noreferrer" : ""}
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   className="p-3 rounded-full bg-accent hover:bg-primary hover:text-primary-foreground transition-colors duration-200"
