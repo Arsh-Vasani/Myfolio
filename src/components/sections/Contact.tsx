@@ -67,8 +67,8 @@ const Contact = () => {
         >
           <h2 className="text-4xl sm:text-5xl font-bold mb-6">Get In Touch</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Have a project in mind or just want to chat? I'd love to hear from you. 
-            Let's discuss how we can work together to bring your ideas to life.
+            Have a project in mind or just want to chat? I&apos;d love to hear from you. 
+            Let&apos;s discuss how we can work together to bring your ideas to life.
           </p>
         </motion.div>
 
@@ -81,10 +81,10 @@ const Contact = () => {
             className="space-y-8"
           >
             <div>
-              <h3 className="text-2xl font-semibold mb-6">Let's Connect</h3>
+              <h3 className="text-2xl font-semibold mb-6">Let&apos;s Connect</h3>
               <p className="text-muted-foreground mb-8">
-                I'm always interested in new opportunities and exciting projects. 
-                Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                I&apos;m always interested in new opportunities and exciting projects. 
+                Whether you have a question or just want to say hi, I&apos;ll try my best to get back to you!
               </p>
             </div>
 
@@ -146,7 +146,7 @@ const Contact = () => {
                     <span className="font-semibold">Available for work</span>
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    I'm currently available for freelance projects and full-time opportunities.
+                    I&apos;m currently available for freelance projects and full-time opportunities.
                   </p>
                 </CardContent>
               </Card>
@@ -263,8 +263,8 @@ const Contact = () => {
             <CardContent className="p-8">
               <h3 className="text-2xl font-semibold mb-4">Ready to Start Your Project?</h3>
               <p className="text-muted-foreground mb-6">
-                I'm excited to work with you! Whether it's a small website or a complex application, 
-                I'm here to help bring your vision to life with clean code and beautiful design.
+                I&apos;m excited to work with you! Whether it&apos;s a small website or a complex application, 
+                I&apos;m here to help bring your vision to life with clean code and beautiful design.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button

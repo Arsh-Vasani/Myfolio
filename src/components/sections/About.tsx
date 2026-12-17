@@ -121,9 +121,9 @@ const About = () => {
             <CardContent className="p-8">
               <h3 className="text-2xl font-semibold mb-4">What Drives Me</h3>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I believe technology should solve real problems and make people's lives better. 
+                I believe technology should solve real problems and make people&apos;s lives better. 
                 Every line of code I write, every design decision I make, is guided by this principle. 
-                When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, 
+                When I&apos;m not coding, you&apos;ll find me exploring new technologies, contributing to open-source projects, 
                 or sharing knowledge with the developer community.
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-4">

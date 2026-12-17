@@ -169,8 +169,8 @@ const Projects = () => {
             <CardContent className="p-8">
               <h3 className="text-2xl font-semibold mb-4">Interested in Working Together?</h3>
               <p className="text-muted-foreground mb-6">
-                I'm always excited to work on new projects and collaborate with amazing people. 
-                Let's discuss how we can bring your ideas to life!
+                I&apos;m always excited to work on new projects and collaborate with amazing people. 
+                Let&apos;s discuss how we can bring your ideas to life!
               </p>
               <Button
                 size="lg"

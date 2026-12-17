@@ -150,7 +150,7 @@ const Skills = () => {
                 </CardHeader>
                 <CardContent>
                   <p className="text-muted-foreground mb-4">
-                    I'm always exploring new technologies and improving my skills. Currently learning:
+                    I&apos;m always exploring new technologies and improving my skills. Currently learning:
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <Badge variant="default" className="text-xs">Rust</Badge>
