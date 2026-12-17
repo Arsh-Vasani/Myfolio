@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter } from "lucide-react";
+import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { GithubIcon, LinkedinIcon, XIcon } from "@/components/BrandIcons";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -28,9 +29,9 @@ const Contact = () => {
   ];
 
   const socialLinks = [
-    { icon: Github, href: personalData.social.github, label: "GitHub" },
-    { icon: Linkedin, href: personalData.social.linkedin, label: "LinkedIn" },
-    { icon: Twitter, href: personalData.social.twitter, label: "Twitter" },
+    { icon: GithubIcon, href: personalData.social.github, label: "GitHub" },
+    { icon: LinkedinIcon, href: personalData.social.linkedin, label: "LinkedIn" },
+    { icon: XIcon, href: personalData.social.twitter, label: "Twitter" },
   ];
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -284,7 +285,7 @@ const Contact = () => {
                   }}
                   disabled={!personalData.social.linkedin}
                 >
-                  <Linkedin className="mr-2 h-5 w-5" />
+                  <LinkedinIcon className="mr-2 h-5 w-5" />
                   Connect on LinkedIn
                 </Button>
               </div>
