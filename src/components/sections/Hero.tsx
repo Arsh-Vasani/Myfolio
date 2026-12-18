@@ -1,15 +1,16 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Download, ChevronDown, Github, Linkedin, Twitter } from "lucide-react";
+import { Download, ChevronDown } from "lucide-react";
+import { GithubIcon, LinkedinIcon, XIcon } from "@/components/BrandIcons";
 import { Button } from "@/components/ui/button";
 import { personalData } from "@/data/personal";
 
 const Hero = () => {
   const socialLinks = [
-    { icon: Github, href: personalData.social.github, label: "GitHub" },
-    { icon: Linkedin, href: personalData.social.linkedin, label: "LinkedIn" },
-    { icon: Twitter, href: personalData.social.twitter, label: "Twitter" },
+    { icon: GithubIcon, href: personalData.social.github, label: "GitHub" },
+    { icon: LinkedinIcon, href: personalData.social.linkedin, label: "LinkedIn" },
+    { icon: XIcon, href: personalData.social.twitter, label: "Twitter" },
   ];
 
   const scrollToNext = () => {
@@ -43,7 +44,7 @@ const Hero = () => {
               className="space-y-4"
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-                Hi, I'm{" "}
+                Hi, I&apos;m{" "}
                 <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                   {personalData.name.split(" ")[0]}
                 </span>

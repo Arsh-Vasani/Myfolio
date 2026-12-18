@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { ExternalLink, Github, Eye } from "lucide-react";
+import { ExternalLink, Eye } from "lucide-react";
+import { GithubIcon } from "@/components/BrandIcons";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -92,7 +93,7 @@ const Projects = () => {
                       onClick={() => window.open(project.githubUrl, "_blank")}
                       className="opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     >
-                      <Github className="h-4 w-4" />
+                      <GithubIcon className="h-4 w-4" />
                     </Button>
                   </div>
                   {project.featured && (
@@ -147,7 +148,7 @@ const Projects = () => {
                         }}
                         disabled={!project.githubUrl}
                       >
-                        <Github className="mr-2 h-4 w-4" />
+                        <GithubIcon className="mr-2 h-4 w-4" />
                         Code
                       </Button>
                     </div>
@@ -169,8 +170,8 @@ const Projects = () => {
             <CardContent className="p-8">
               <h3 className="text-2xl font-semibold mb-4">Interested in Working Together?</h3>
               <p className="text-muted-foreground mb-6">
-                I'm always excited to work on new projects and collaborate with amazing people. 
-                Let's discuss how we can bring your ideas to life!
+                I&apos;m always excited to work on new projects and collaborate with amazing people. 
+                Let&apos;s discuss how we can bring your ideas to life!
               </p>
               <Button
                 size="lg"

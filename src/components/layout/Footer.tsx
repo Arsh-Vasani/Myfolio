@@ -1,14 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Twitter, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import { GithubIcon, LinkedinIcon, XIcon } from "@/components/BrandIcons";
 import { personalData } from "@/data/personal";
 
 const Footer = () => {
   const socialLinks = [
-    { icon: Github, href: personalData.social.github, label: "GitHub" },
-    { icon: Linkedin, href: personalData.social.linkedin, label: "LinkedIn" },
-    { icon: Twitter, href: personalData.social.twitter, label: "Twitter" },
+    { icon: GithubIcon, href: personalData.social.github, label: "GitHub" },
+    { icon: LinkedinIcon, href: personalData.social.linkedin, label: "LinkedIn" },
+    { icon: XIcon, href: personalData.social.twitter, label: "Twitter" },
   ];
 
   const contactInfo = [
